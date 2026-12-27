@@ -26,7 +26,7 @@ All configurations use identical original model constants and fixtures. No offli
 
 ## Reproduce process
 
-我是用清大電機的工作站架設環境並執行程式，如果要得到程式執行的結果，助教可以直接進入我的工作站，帳號：m115061579、密碼1988viva，進入後直接在/home/m115/m115061579/這個資料夾上傳github上面的xqmac_midterm.zip，接著依序按照以下指令輸入：
+我是用清大電機的工作站架設環境並執行程式，如果要得到程式執行的結果，進入後直接在/home/m115/m115061579/這個資料夾上傳github上面的xqmac_midterm.zip，接著依序按照以下指令輸入：
 
 ```bash
 ssh -X ws26
